@@ -17,7 +17,7 @@ type Company = {
   offices: readonly Office[];
 };
 
-const email = "hoperisingagro@gmail.com";
+const email = "info@hoperisingagroallied.com";
 
 export const company = {
   name: "HOPERISING AGRO ALLIED INVESTMENT LIMITED",

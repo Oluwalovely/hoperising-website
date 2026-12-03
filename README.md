@@ -33,4 +33,4 @@ Set `SITE_URL` to the confirmed public HTTPS origin before a deployment build. `
 - `docs/DEPLOYMENT.md`: company review items, hosting configuration and publishing checks.
 - `docs/VERIFICATION.md`: final review results and limits.
 
-The four-page company profile remains in `docs`. The corrected email is `hoperisingagro@gmail.com`. Proposed mission, vision and values remain qualified until company approval. The site has not been deployed.
+The four-page company profile remains in `docs`. The current company email is `info@hoperisingagroallied.com`. Proposed mission, vision and values remain qualified until company approval. The site has not been deployed.

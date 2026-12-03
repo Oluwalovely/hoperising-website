@@ -6,7 +6,7 @@ The website is implemented locally. It has not been deployed.
 
 - Obtain company approval for the proposed mission, vision and core values. Their qualification remains visible in the website until approval is recorded.
 - Confirm the branch address spelling, especially "KLM, 10" and "Old Ogbomoso-Ilorin Old Road". The website preserves the profile's wording.
-- Confirm the office addresses and telephone numbers remain current. The email is `hoperisingagro@gmail.com`, following the user's correction.
+- Confirm the office addresses and telephone numbers remain current. The email is `info@hoperisingagroallied.com`, following the user's update on 2 December 2026.
 - The supplied company logo is used in the header, footer and browser icons. The full registered name remains displayed alongside the branding.
 - Commodity and produce-sack images are generated illustrations, not photographs of company premises or current stock. Visible illustrative-image captions were removed at the user's request; provenance is recorded in ASSETS.md and the alternative text identifies the illustrations.
 - Cocoa was added at the user's request and is not named in the original profile. Confirm that it should remain in the published commodity section; its card invites enquiries without claiming stock availability.

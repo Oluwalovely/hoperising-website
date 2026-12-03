@@ -20,9 +20,9 @@ This document separates facts supplied in the profile, user corrections, propose
 | Importation | Agricultural produce importation, where applicable, as part of produce-trading activities | 3 |
 | Telephone 1 | 08033285112 | 4 |
 | Telephone 2 | 09011224351 | 4 |
-| Email | hoperisingagro@gmail.com | User correction in CONTENT.md, confirmed in conversation |
+| Email | info@hoperisingagroallied.com | Company mailbox created in Zoho; user requested website update on 2 December 2026 |
 
-Email update: The PDF lists `adewalealabi1975@gmail.com`. The user replaced it with **hoperisingagro@gmail.com**, which is the contact address to use throughout the website, including visible text and email links. The PDF remains unchanged as the original source document.
+Email update, 2 December 2026: Use **info@hoperisingagroallied.com** throughout the website, including visible text and email links, at the user's request after creating the Zoho mailbox and verifying its DNS records. This replaces the previously supplied `hoperisingagro@gmail.com`. The PDF lists `adewalealabi1975@gmail.com` and remains unchanged as the original source document. The Gmail account remains separate from the company mailbox.
 
 Display the registration number as **RC No. 1808726**. It identifies the registration recorded in the profile and must not be presented as proof of current compliance or regulatory endorsement.
 
@@ -208,7 +208,7 @@ Display both telephone numbers, the supplied email and both office addresses fro
 | --- | --- |
 | 08033285112 | `tel:+2348033285112` |
 | 09011224351 | `tel:+2349011224351` |
-| hoperisingagro@gmail.com | `mailto:hoperisingagro@gmail.com` |
+| info@hoperisingagroallied.com | `mailto:info@hoperisingagroallied.com` |
 
 The international telephone link targets are normalised from the Nigerian numbers supplied in the PDF. Preserve the original local numbers in visible text.
 
@@ -257,7 +257,7 @@ Canonical URL, sitemap URLs and absolute sharing URLs depend on the confirmed pr
 ### Clarification requested before final publication
 
 - Confirm the branch address spelling, particularly "KLM, 10" and "Old Ogbomoso-Ilorin Old Road". Retain source wording in the meantime.
-- Confirm the supplied telephone numbers and office addresses are current and intended for public business enquiries. The email has been updated to `hoperisingagro@gmail.com` by the user; use that correction rather than the PDF's earlier address.
+- Confirm the supplied telephone numbers and office addresses are current and intended for public business enquiries. The email has been updated to `info@hoperisingagroallied.com` by the user; use that address rather than the earlier Gmail addresses.
 
 ### Deployment inputs still to be supplied
 

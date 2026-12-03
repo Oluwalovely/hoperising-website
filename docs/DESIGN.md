@@ -8,7 +8,7 @@ Audit follow-up, 16 November 2026: The primary button hover uses the named fores
 
 Status: All requested page sections are implemented and checked in the local production review. See VERIFICATION.md for results and DEPLOYMENT.md for publication preparation.
 
-Content reference: [CONTENT.md](./CONTENT.md). Use `hoperisingagro@gmail.com` throughout the website, following the user's correction.
+Content reference: [CONTENT.md](./CONTENT.md). Use `info@hoperisingagroallied.com` throughout the website, following the user's update on 2 December 2026.
 
 Critique follow-up, 16 November 2026: The supplied logo is used in the header and footer. The header supporting company name uses 12px text with natural wrapping. Company Details replaces Home in primary navigation, while the logo and footer retain Home links. Commodity cards include direct email enquiry links with their names in the subject and space for quantity and location. These refinements preserve the existing colours, typefaces, section order and corporate facts; earlier temporary-wordmark references below describe the initial design stage.
 
